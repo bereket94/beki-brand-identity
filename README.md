@@ -9,6 +9,6 @@ The `business-card/` folder contains:
 - `back.png` - back side, without a QR code
 - `beki-business-card-print.pdf` - two-page print file (front first, back second)
 
-Current website: https://www.bekidigitalsolutions.pro.et
+Current website: https://bekidigitalsolutions.pro.et
 
 Brand slogan: Innovate. Build. Grow.
